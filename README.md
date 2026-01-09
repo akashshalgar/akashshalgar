@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Bhardwaj Mishra</h1>
+<h1 align="center">Hi 👋, I'm Akash Shalgar</h1>
 <h3 align="center">Automating infrastructure, optimizing CI/CD pipelines, and ensuring scalable, secure deployments.</h3>
 
 👯 I’m looking to collaborate on cloud automation, container orchestration, and DevOps best practices.
